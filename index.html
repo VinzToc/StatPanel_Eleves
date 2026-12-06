@@ -63,7 +63,7 @@ header.top img:hover{transform:rotate(-5deg) scale(1.05)}
  <div class="card"><h2 id="sTitle"></h2>
   <div id="sCons"></div>
   <h3>Qui est observé ?</h3><span class="seg" id="sMode"></span>
-  <div id="sListe" class="who hide" style="margin-top:14px">⚠ Aucune liste d'élèves sur cet appareil. <label class="btn s" style="margin-left:6px">📂 Charger la liste (.xlsx / .csv de MesAppsEPS Prof)<input type="file" id="sListeIn" accept=".xlsx,.csv" hidden></label></div>
+  <div id="sListe" class="who hide" style="margin-top:14px"></div>
   <div id="sClasse" class="hide" style="margin-top:14px"><label class="f" style="max-width:240px">Classe du ou des camarades<input type="text" id="sClasseIn" maxlength="15" placeholder="ex. 3PM"></label></div>
   <div id="sCamps" style="margin-top:14px"></div>
  </div>
@@ -96,5 +96,6 @@ header.top img:hover{transform:rotate(-5deg) scale(1.05)}
 <script>window.SP_MODE='eleve';</script>
 <script src="statpanel.js"></script>
 <script src="nouveautes.js" defer></script>
+<script src="portail-barre.js" data-pdc="eleve" data-import="non" defer></script>
 <script src="footer.js" data-pdc="eleve" defer></script>
 </body></html>
