@@ -1,1 +1,1 @@
-const APP_VERSION="1.2.5"; // ← seul endroit à modifier pour changer la version (le service worker la lit)
+const APP_VERSION="1.2.6"; // ← seul endroit à modifier pour changer la version (le service worker la lit)
